@@ -50,7 +50,8 @@
         </div>
 
         <div class="home-image">
-            <img src="profile.jpg" alt="Nikalya Profile Photo">
+            <img src="portfolio nikalya.jpeg" alt="Nikalya Profile Photo" class="profile-image">
+            
         </div>
     </section>
 
@@ -340,7 +341,7 @@
 
 
 
-   
+
 <!-- Contact Section -->
 <section id="contact" class="contact">
 
@@ -358,21 +359,25 @@
 
             <div class="contact-card">
                 <h3>📧 Email</h3>
-                <p>your-email@example.com</p>
+                <a href="mailto:nikalyah170@gmail.com">
+                    nikalyah170@gmail.com
+                </a>
             </div>
 
             <div class="contact-card">
                 <h3>💻 GitHub</h3>
-                <a href="https://github.com/YOUR_USERNAME"
-                   target="_blank">
+                <a href="https://github.com/nikalyas149"
+                   target="_blank"
+                   rel="noopener noreferrer">
                    Visit My GitHub
                 </a>
             </div>
 
             <div class="contact-card">
                 <h3>🔗 LinkedIn</h3>
-                <a href="https://www.linkedin.com/in/YOUR_USERNAME"
-                   target="_blank">
+                <a href="https://www.linkedin.com/in/nikalya-h-796263428"
+                   target="_blank"
+                   rel="noopener noreferrer">
                    Visit My LinkedIn
                 </a>
             </div>
@@ -380,32 +385,38 @@
         </div>
 
         <!-- Contact Form -->
-        <form class="contact-form" id="contactForm">
+        <form class="contact-form"
+      action="https://formsubmit.co/nikalyah170@gmail.com"
+      method="POST">
 
-            <input type="text"
-                   id="name"
-                   placeholder="Your Name"
-                   required>
+    <input type="text"
+           name="name"
+           placeholder="Your Name"
+           required>
 
-            <input type="email"
-                   id="email"
-                   placeholder="Your Email"
-                   required>
+    <input type="email"
+           name="email"
+           placeholder="Your Email"
+           required>
 
-            <textarea id="message"
-                      placeholder="Your Message"
-                      rows="6"
-                      required></textarea>
+    <textarea name="message"
+              placeholder="Your Message"
+              rows="6"
+              required></textarea>
 
-            <button type="submit" class="btn">
-                Send Message
-            </button>
+    <input type="hidden" name="_subject"
+           value="New Portfolio Contact Message">
 
-        </form>
+    <button type="submit" class="btn">
+        Send Message
+    </button>
+
+</form>
 
     </div>
 
 </section>
+
 
 
     <!-- Footer -->

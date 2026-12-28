@@ -115,12 +115,20 @@ header {
 
 /* Profile Image */
 .home-image img {
-    width: 300px;
-    height: 300px;
+    width: 400px;
+    height: 400px;
     object-fit: cover;
     border-radius: 50%;
     border: 5px solid #a855f7;
     box-shadow: 0 0 35px #9333ea;
+}
+
+.profile-image {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #8b5cf6;
 }
 
 /* Common Sections */
@@ -181,6 +189,8 @@ footer {
         height: 220px;
     }
 }
+
+
 
 /* About Section */
 
@@ -445,11 +455,6 @@ footer {
     }
 }
 
-@media (max-width: 600px) {
-    .projects-container {
-        grid-template-columns: 1fr;
-    }
-}
 
 /* Education Section */
 
@@ -650,6 +655,13 @@ footer {
 @media (max-width: 768px) {
     .contact-container {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .home-image img {
+        width: 220px;
+        height: 220px;
     }
 }
 
